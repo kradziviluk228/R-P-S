@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Камень-Ножницы-Бумага</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="login">
+        <h1>Добро пожаловать в игру!</h1>
+        <input type="text" id="name" placeholder="Твоё имя" autocomplete="off">
+        <button id="playBtn">Играть</button>
+    </div>
+
+    <div id="game" style="display: none;">
+        <h2>Ты: <span id="myName"></span> против <span id="opponentName"></span></h2>
+        <div id="moves">
+            <button class="move" data-move="камень">✊ Камень</button>
+            <button class="move" data-move="ножницы">✌️ Ножницы</button>
+            <button class="move" data-move="бумага">✋ Бумага</button>
+        </div>
+        <p id="status">Выбери ход!</p>
+    </div>
+
+    <div id="result" style="display: none;">
+        <h2 id="resultMessage"></h2>
+        <p>Ты выбрал <span id="myMove"></span>, соперник выбрал <span id="opponentMove"></span>.</p>
+        <button id="againBtn">Ещё раунд</button>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
